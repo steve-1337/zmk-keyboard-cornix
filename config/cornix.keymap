@@ -36,7 +36,6 @@
     combos {
         compatible = "zmk,combos";
 
-        /* MO(4) + OSL(2) -> TG(1) (links und rechts, wie in Vial) */
         combo_tg1_left {
             timeout-ms = <50>;
             key-positions = <12 24>;
@@ -51,7 +50,6 @@
             layers = <BASE QWERTY>;
         };
 
-        /* J + Y -> ESC */
         combo_esc {
             timeout-ms = <50>;
             key-positions = <0 1>;
@@ -59,7 +57,6 @@
             layers = <BASE>;
         };
 
-        /* Ü (LBKT) + Ä (SQT) -> LCTRL */
         combo_lctrl {
             timeout-ms = <50>;
             key-positions = <27 28>;
@@ -67,7 +64,6 @@
             layers = <BASE>;
         };
 
-        /* X + Ü (LBKT) -> TAB */
         combo_tab {
             timeout-ms = <50>;
             key-positions = <26 27>;
@@ -75,7 +71,6 @@
             layers = <BASE>;
         };
 
-        /* G + Komma -> RCTRL */
         combo_rctrl {
             timeout-ms = <50>;
             key-positions = <33 34>;
@@ -83,7 +78,6 @@
             layers = <BASE>;
         };
 
-        /* Komma + Punkt -> LALT */
         combo_lalt {
             timeout-ms = <50>;
             key-positions = <34 35>;
@@ -91,7 +85,6 @@
             layers = <BASE>;
         };
 
-        /* Z + U -> PSCRN */
         combo_pscrn {
             timeout-ms = <50>;
             key-positions = <2 3>;
@@ -99,10 +92,9 @@
             layers = <BASE>;
         };
 
-        /* BT_SEL 0 + BT_SEL 2 auf Layer 4 -> aktuelles BT-Profil löschen */
         combo_bt_clr {
             timeout-ms = <50>;
-            key-positions = <38 40>;
+            key-positions = <41 43>;
             bindings = <&bt BT_CLR>;
             layers = <NAV>;
         };
@@ -117,7 +109,7 @@
                 &kp J    &kp Y    &kp Z     &kp U     &kp A      &kp Q                        &kp P     &kp B     &kp M      &kp L     &kp F    &kp MINUS
                 &sl SYM  &kp C    &kp S     &kp I     &kp E      &kp O                        &kp D     &kp T     &kp N      &kp R     &kp H    &sl SYM
                 &mo NAV  &kp V    &kp X     &kp LBKT  &kp SQT    &kp SEMI   &none   &kp C_MUTE &kp W     &kp G     &kp COMMA  &kp DOT   &kp K    &mo NAV
-                                            &kp LGUI  &sk LSHFT  &mo NUM                      &kp RET   &kp SPACE &kp BSPC
+                &none    &none    &none     &kp LGUI  &sk LSHFT  &mo NUM                      &kp RET   &kp SPACE &kp BSPC   &none     &none    &none
             >;
             sensor-bindings = <&inc_dec_kp PG_UP PG_DN &inc_dec_kp C_VOL_DN C_VOL_UP>;
         };
@@ -128,7 +120,7 @@
                 &kp MINUS  &kp Q    &kp W     &kp E     &kp R      &kp T                      &kp Y     &kp U     &kp I      &kp O     &kp P    &kp LBKT
                 &sl SYM    &kp A    &kp S     &kp D     &kp F      &kp G                      &kp H     &kp J     &kp K      &kp L     &kp SEMI &lt SYM SQT
                 &kp LCTRL  &kp Z    &kp X     &kp C     &kp V      &kp B    &trans   &trans   &kp N     &kp M     &kp COMMA  &kp DOT   &kp FSLH &lt NAV RET
-                                              &trans    &trans     &trans                     &trans    &trans    &trans
+                &none      &none    &none     &trans    &trans     &trans                     &trans    &trans    &trans     &none     &none    &none
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP &scroll_encoder>;
         };
@@ -139,7 +131,7 @@
                 &kp LS(N3) &kp RA(E)     &kp LS(FSLH) &kp RA(N8)   &kp RA(N9)   &kp GRAVE                   &kp LS(N1)    &kp NUBS     &kp LS(NUBS) &kp LS(N0) &kp LS(N6)    &kp RA(Q)
                 &none      &kp RA(MINUS) &kp LS(N7)   &kp RA(N7)   &kp RA(N0)   &kp LS(RBKT)                &kp LS(MINUS) &kp LS(N8)   &kp LS(N9)   &kp FSLH   &kp LS(DOT)   &none
                 &kp LCTRL  &kp NUHS      &kp LS(N4)   &kp RA(NUBS) &kp RA(RBKT) &kp LS(EQUAL) &trans &trans &kp RBKT      &kp LS(N5)   &kp LS(N2)   &kp LS(NUHS) &kp LS(COMMA) &kp RET
-                                                      &trans       &trans       &trans                      &trans        &trans       &trans
+                &none      &none         &none        &trans       &trans       &trans                      &trans        &trans       &trans       &none      &none         &none
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP &scroll_encoder>;
         };
@@ -150,7 +142,7 @@
                 &kp N1   &kp N2   &kp N3   &kp N4   &kp N5   &kp N6                     &kp COMMA &kp N7   &kp N8   &kp N9   &kp N0   &kp BSPC
                 &kp ESC  &trans   &trans   &trans   &trans   &trans                     &kp DOT   &kp N4   &kp N5   &kp N6   &trans   &trans
                 &kp F1   &kp F2   &kp F3   &kp F4   &kp F5   &kp F6   &trans   &trans   &trans    &kp N1   &kp N2   &kp N3   &trans   &kp RET
-                                           &trans   &trans   &trans                     &trans    &kp KP_N0 &trans
+                &none    &none    &none    &trans   &trans   &trans                     &trans    &kp KP_N0 &trans  &none    &none    &none
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP &scroll_encoder>;
         };
@@ -161,7 +153,7 @@
                 &trans   &kp PG_UP &kp TAB  &kp UP   &kp DEL   &kp PG_DN                  &kp PG_DN &kp DEL  &kp UP   &kp TAB   &kp PG_UP &trans
                 &trans   &kp HOME  &kp LEFT &kp DOWN &kp RIGHT &kp END                    &kp HOME  &kp LEFT &kp DOWN &kp RIGHT &kp END   &trans
                 &trans   &trans    &trans   &trans   &trans    &trans   &trans   &trans   &trans    &trans   &trans   &trans    &trans    &trans
-                                            &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2        &trans    &trans   &trans
+                &none    &none     &none    &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2        &trans    &trans   &trans   &none     &none     &none
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP &scroll_encoder>;
         };
