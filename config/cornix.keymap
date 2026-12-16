@@ -101,7 +101,7 @@
                 &mo NAV  &kp V    &kp X     &kp LBKT  &kp SQT    &kp SEMI   &none   &kp C_MUTE &kp W     &kp G     &kp COMMA  &kp DOT   &kp K    &mo NAV
                 &none    &none    &none     &kp LGUI  &sk LSHFT  &mo NUM                      &kp RET   &kp SPACE &kp BSPC   &none     &none    &none
             >;
-            sensor-bindings = <&inc_dec_kp PG_UP PG_DN &inc_dec_kp C_VOL_DN C_VOL_UP>;
+            sensor-bindings = <&inc_dec_kp PG_DN PG_UP &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         qwerty_layer {
@@ -112,7 +112,7 @@
                 &kp LCTRL  &kp Z    &kp X     &kp C     &kp V      &kp B    &trans   &trans   &kp N     &kp M     &kp COMMA  &kp DOT   &kp FSLH &lt NAV RET
                 &none      &none    &none     &trans    &trans     &trans                     &trans    &trans    &trans     &none     &none    &none
             >;
-            sensor-bindings = <&inc_dec_kp PG_UP PG_DN &inc_dec_kp C_VOL_DN C_VOL_UP>;
+            sensor-bindings = <&inc_dec_kp PG_DN PG_UP &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         sym_layer {
@@ -123,7 +123,7 @@
                 &kp LCTRL  &kp NUHS      &kp LS(N4)   &kp RA(NUBS) &kp RA(RBKT) &kp LS(EQUAL) &trans &trans &kp RBKT      &kp LS(N5)   &kp LS(N2)   &kp LS(NUHS) &kp LS(COMMA) &kp RET
                 &none      &none         &none        &trans       &trans       &trans                      &trans        &trans       &trans       &none      &none         &none
             >;
-            sensor-bindings = <&inc_dec_kp PG_UP PG_DN &inc_dec_kp C_VOL_DN C_VOL_UP>;
+            sensor-bindings = <&inc_dec_kp PG_DN PG_UP &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         num_layer {
@@ -134,7 +134,7 @@
                 &kp F1   &kp F2   &kp F3   &kp F4   &kp F5   &kp F6   &trans   &trans   &trans    &kp N1   &kp N2   &kp N3   &trans   &kp RET
                 &none    &none    &none    &trans   &trans   &trans                     &trans    &kp N0   &trans   &none    &none    &none
             >;
-            sensor-bindings = <&inc_dec_kp PG_UP PG_DN &inc_dec_kp C_VOL_DN C_VOL_UP>;
+            sensor-bindings = <&inc_dec_kp PG_DN PG_UP &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         nav_layer {
@@ -145,7 +145,7 @@
                 &trans       &trans     &trans    &trans    &trans     &trans   &trans   &trans   &trans     &trans    &trans    &trans     &trans     &trans
                 &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &trans &trans   &trans                     &trans     &trans    &trans     &none      &none      &none
             >;
-            sensor-bindings = <&inc_dec_kp PG_UP PG_DN &inc_dec_kp C_VOL_DN C_VOL_UP>;
+            sensor-bindings = <&inc_dec_kp PG_DN PG_UP &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
     };
 };
