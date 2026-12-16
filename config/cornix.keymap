@@ -98,7 +98,7 @@
             bindings = <
                 &kp J    &kp Y    &kp Z     &kp U     &kp A      &kp Q                        &kp P     &kp B     &kp M      &kp L     &kp F    &kp MINUS
                 &sl SYM  &kp C    &kp S     &kp I     &kp E      &kp O                        &kp D     &kp T     &kp N      &kp R     &kp H    &sl SYM
-                &mo NAV  &kp V    &kp X     &kp LBKT  &kp SQT    &kp SEMI   &none   &kp C_MUTE &kp W     &kp G     &kp COMMA  &kp DOT   &kp K    &mo NAV
+                &mo NAV  &kp V    &kp X     &kp LBKT  &kp SQT    &kp SEMI   &kp LG(LA(K)) &kp C_MUTE &kp W &kp G &kp COMMA  &kp DOT   &kp K    &mo NAV
                 &none    &none    &none     &kp LGUI  &sk LSHFT  &mo NUM                      &kp RET   &kp SPACE &kp BSPC   &none     &none    &none
             >;
             sensor-bindings = <&inc_dec_kp PG_DN PG_UP &inc_dec_kp C_VOL_UP C_VOL_DN>;
