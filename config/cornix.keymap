@@ -23,6 +23,32 @@
 };
 
 / {
+    macros {
+        bt_only_0: bt_only_0 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <100>;
+            tap-ms = <40>;
+            bindings = <&bt BT_SEL 0>, <&bt BT_DISC 1>, <&bt BT_DISC 2>;
+        };
+
+        bt_only_1: bt_only_1 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <100>;
+            tap-ms = <40>;
+            bindings = <&bt BT_SEL 1>, <&bt BT_DISC 0>, <&bt BT_DISC 2>;
+        };
+
+        bt_only_2: bt_only_2 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <100>;
+            tap-ms = <40>;
+            bindings = <&bt BT_SEL 2>, <&bt BT_DISC 0>, <&bt BT_DISC 1>;
+        };
+    };
+
     combos {
         compatible = "zmk,combos";
 
@@ -98,7 +124,7 @@
             bindings = <
                 &kp J    &kp Y    &kp Z     &kp U     &kp A      &kp Q                        &kp P     &kp B     &kp M      &kp L     &kp F    &kp MINUS
                 &sl SYM  &kp C    &kp S     &kp I     &kp E      &kp O                        &kp D     &kp T     &kp N      &kp R     &kp H    &sl SYM
-                &mo NAV  &kp V    &kp X     &kp LBKT  &kp SQT    &kp SEMI   &kp LG(LA(K)) &kp C_MUTE &kp W &kp G &kp COMMA  &kp DOT   &kp K    &mo NAV
+                &mo NAV  &kp V    &kp X     &kp LBKT  &kp SQT    &kp SEMI   &none   &kp C_MUTE &kp W     &kp G     &kp COMMA  &kp DOT   &kp K    &mo NAV
                 &none    &none    &none     &kp LGUI  &sk LSHFT  &mo NUM                      &kp RET   &kp SPACE &kp BSPC   &none     &none    &none
             >;
             sensor-bindings = <&inc_dec_kp PG_DN PG_UP &inc_dec_kp C_VOL_UP C_VOL_DN>;
@@ -140,10 +166,10 @@
         nav_layer {
             display-name = "Nav_BT";
             bindings = <
-                &trans       &kp PG_UP  &kp TAB   &kp UP    &kp DEL    &kp PG_DN                  &kp PG_DN  &kp DEL   &kp UP    &kp TAB    &kp PG_UP  &trans
-                &trans       &kp HOME   &kp LEFT  &kp DOWN  &kp RIGHT  &kp END                    &kp HOME   &kp LEFT  &kp DOWN  &kp RIGHT  &kp END    &trans
-                &trans       &trans     &trans    &trans    &trans     &trans   &trans   &trans   &trans     &trans    &trans    &trans     &trans     &trans
-                &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &trans &trans   &trans                     &trans     &trans    &trans     &none      &none      &none
+                &trans     &kp PG_UP  &kp TAB    &kp UP    &kp DEL    &kp PG_DN                  &kp PG_DN  &kp DEL   &kp UP    &kp TAB    &kp PG_UP  &trans
+                &trans     &kp HOME   &kp LEFT   &kp DOWN  &kp RIGHT  &kp END                    &kp HOME   &kp LEFT  &kp DOWN  &kp RIGHT  &kp END    &trans
+                &trans     &trans     &trans     &trans    &trans     &trans   &trans   &trans   &trans     &trans    &trans    &trans     &trans     &trans
+                &bt_only_0 &bt_only_1 &bt_only_2 &trans    &trans     &trans                     &trans     &trans    &trans    &none      &none      &none
             >;
             sensor-bindings = <&inc_dec_kp PG_DN PG_UP &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
