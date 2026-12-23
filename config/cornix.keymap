@@ -26,10 +26,10 @@
 
 / {
     behaviors {
-        scroll_encoder: scroll_encoder {
-            compatible = "zmk,behavior-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
+        msc_enc: msc_enc {
+            compatible = "zmk,behavior-sensor-rotate-var";
+            #sensor-binding-cells = <2>;
+            bindings = <&msc>, <&msc>;
             tap-ms = <20>;
         };
     };
@@ -162,12 +162,12 @@
         mouse_layer {
             display-name = "Mouse";
             bindings = <
-                &trans &trans &trans &trans &trans &trans                 &trans &mkp LCLK      &mmv MOVE_UP   &mkp RCLK       &trans &trans
-                &trans &trans &trans &trans &trans &trans                 &trans &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &trans &trans
-                &trans &trans &trans &trans &trans &trans &trans   &mkp MCLK &trans &trans      &trans         &trans          &trans &trans
-                &trans &trans &trans &trans &trans &trans                 &trans &trans         &trans         &none           &none  &none
+                &trans &trans &trans &trans &trans &trans                 &trans    &mkp LCLK      &mmv MOVE_UP   &mkp RCLK       &trans &trans
+                &trans &trans &trans &trans &trans &trans                 &trans    &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &trans &trans
+                &trans &trans &trans &trans &trans &trans &trans   &mkp MCLK &trans &trans         &trans         &trans          &trans &trans
+                &trans &trans &trans &trans &trans &trans                 &trans    &trans         &trans         &none           &none  &none
             >;
-            sensor-bindings = <&inc_dec_kp PG_DN PG_UP &scroll_encoder>;
+            sensor-bindings = <&inc_dec_kp PG_DN PG_UP &msc_enc SCRL_DOWN SCRL_UP>;
         };
     };
 };
