@@ -167,7 +167,7 @@
                 &trans &trans &trans &trans &trans &trans &trans   &mkp MCLK &trans &trans         &trans         &trans          &trans &trans
                 &trans &trans &trans &trans &trans &trans                 &trans    &trans         &trans         &none           &none  &none
             >;
-            sensor-bindings = <&inc_dec_kp PG_DN PG_UP &msc_enc SCRL_DOWN SCRL_UP>;
+            sensor-bindings = <&msc_enc SCRL_DOWN SCRL_UP &inc_dec_kp PG_DN PG_UP>;
         };
     };
 };
