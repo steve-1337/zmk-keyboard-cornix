@@ -164,10 +164,11 @@
             bindings = <
                 &trans &trans &trans &trans &trans &trans                 &trans &mkp LCLK      &mmv MOVE_UP   &mkp RCLK       &trans &trans
                 &trans &trans &trans &trans &trans &trans                 &trans &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &trans &trans
-                &trans &trans &trans &trans &trans &trans &trans   &trans &trans &trans         &trans         &trans          &trans &trans
+                &trans &trans &trans &trans &trans &trans &trans   &mkp MCLK &trans &trans      &trans         &trans          &trans &trans
                 &trans &trans &trans &trans &trans &trans                 &trans &trans         &trans         &none           &none  &none
             >;
             sensor-bindings = <&inc_dec_kp PG_DN PG_UP &scroll_encoder>;
         };
     };
 };
+g
