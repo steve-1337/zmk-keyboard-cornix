@@ -1,6 +1,8 @@
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
+
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 20
 #include <dt-bindings/zmk/pointing.h>
 
 #define BASE   0
@@ -24,13 +26,19 @@
     tapping-term-ms = <200>;
 };
 
+&msc {
+    delay-ms = <0>;
+    time-to-max-speed-ms = <0>;
+    acceleration-exponent = <0>;
+};
+
 / {
     behaviors {
         msc_enc: msc_enc {
             compatible = "zmk,behavior-sensor-rotate-var";
             #sensor-binding-cells = <2>;
             bindings = <&msc>, <&msc>;
-            tap-ms = <20>;
+            tap-ms = <40>;
         };
     };
 
@@ -167,7 +175,7 @@
                 &trans &trans &trans &trans &trans &trans &trans   &mkp MCLK &trans &trans         &trans         &trans          &trans &trans
                 &trans &trans &trans &trans &trans &trans                 &trans    &trans         &trans         &none           &none  &none
             >;
-            sensor-bindings = <&msc_enc SCRL_DOWN SCRL_UP &inc_dec_kp PG_DN PG_UP>;
+            sensor-bindings = <&inc_dec_kp PG_DN PG_UP &msc_enc SCRL_DOWN SCRL_UP>;
         };
     };
 };
