@@ -40,6 +40,86 @@
             bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
             tap-ms = <20>;
         };
+
+        mm_n0: mm_n0 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp N0>, <&kp N0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+            keep-mods = <0>;
+        };
+
+        mm_n1: mm_n1 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp N1>, <&kp N1>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+            keep-mods = <0>;
+        };
+
+        mm_n2: mm_n2 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp N2>, <&kp N2>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+            keep-mods = <0>;
+        };
+
+        mm_n3: mm_n3 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp N3>, <&kp N3>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+            keep-mods = <0>;
+        };
+
+        mm_n4: mm_n4 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp N4>, <&kp N4>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+            keep-mods = <0>;
+        };
+
+        mm_n5: mm_n5 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp N5>, <&kp N5>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+            keep-mods = <0>;
+        };
+
+        mm_n6: mm_n6 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp N6>, <&kp N6>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+            keep-mods = <0>;
+        };
+
+        mm_n7: mm_n7 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp N7>, <&kp N7>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+            keep-mods = <0>;
+        };
+
+        mm_n8: mm_n8 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp N8>, <&kp N8>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+            keep-mods = <0>;
+        };
+
+        mm_n9: mm_n9 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp N9>, <&kp N9>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+            keep-mods = <0>;
+        };
     };
 
     combos {
@@ -148,10 +228,10 @@
         num_layer {
             display-name = "Numbers";
             bindings = <
-                &kp KP_N1 &kp KP_N2 &kp KP_N3 &kp KP_N4 &kp KP_N5 &kp KP_N6                   &kp COMMA &kp KP_N7 &kp KP_N8 &kp KP_N9 &kp KP_N0 &kp BSPC
-                &kp ESC   &trans    &trans    &trans    &trans    &trans                      &kp DOT   &kp KP_N4 &kp KP_N5 &kp KP_N6 &trans    &trans
-                &kp F1    &kp F2    &kp F3    &kp F4    &kp F5    &kp F6   &trans   &trans    &trans    &kp KP_N1 &kp KP_N2 &kp KP_N3 &trans    &kp RET
-                &none     &none     &none     &trans    &trans    &trans                      &trans    &kp KP_N0 &trans    &none     &none     &none
+                &mm_n1    &mm_n2    &mm_n3    &mm_n4    &mm_n5    &mm_n6                      &kp COMMA &mm_n7    &mm_n8    &mm_n9    &mm_n0    &kp BSPC
+                &kp ESC   &trans    &trans    &trans    &trans    &trans                      &kp DOT   &mm_n4    &mm_n5    &mm_n6    &trans    &trans
+                &kp F1    &kp F2    &kp F3    &kp F4    &kp F5    &kp F6   &trans   &trans    &trans    &mm_n1    &mm_n2    &mm_n3    &trans    &kp RET
+                &none     &none     &none     &trans    &trans    &trans                      &trans    &mm_n0    &trans    &none     &none     &none
             >;
             sensor-bindings = <&inc_dec_kp PG_DN PG_UP &inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
